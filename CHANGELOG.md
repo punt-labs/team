@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Removed
+
+- The engineering team no longer lists the eight archived repos
+  (refactory, langlearn, langlearn-anki, langlearn-imagegen, langlearn-tts,
+  langlearn-types, reason-trace, dungeon).
+
 ### Fixed
 
 - Action pin comments now state the version actually pinned. The SHA is
