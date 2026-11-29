@@ -41,7 +41,7 @@ agents.
 
 ## Teams
 
-**Engineering** — ethos, biff, quarry, beadle, vox, lux, punt-kit, z-spec, prfaq, cryptd, refactory, mcp-proxy, postern, claude-agent-sdk-smalltalk, langlearn (and family), use-cases, reason-trace, dungeon, claude-plugins, homebrew-tap, team
+**Engineering** — ethos, biff, quarry, beadle, vox, lux, punt-kit, z-spec, prfaq, cryptd, mcp-proxy, postern, claude-agent-sdk-smalltalk, use-cases, claude-plugins, homebrew-tap, team
 
 Two specialists per domain so worker and evaluator can always be distinct handles with no shared role.
 
